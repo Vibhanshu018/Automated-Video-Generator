@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,86,&H00FFFFFF,&H00202020,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,5,0,2,40,40,300,1
+Style: CapKey,Anton,86,&H003434FF,&H00202020,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,5,0,2,40,40,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:02.45,Cap,,0,0,0,,I {\c&H3434FF&}JOINED{\c&HFFFFFF&} A {\c&H3434FF&}ROBLOX{\c&HFFFFFF&} SERVER
+Dialogue: 0,0:00:02.45,0:00:04.12,Cap,,0,0,0,,WITH {\c&H3434FF&}ONLY{\c&HFFFFFF&} {\c&H3434FF&}ONE{\c&HFFFFFF&} {\c&H3434FF&}PLAYER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.12,0:00:04.91,Cap,,0,0,0,,THREE A.M.
+Dialogue: 0,0:00:04.91,0:00:08.95,Cap,,0,0,0,,COULDN'T SLEEP... SO I PICKED A RANDOM HORROR GAME.
+Dialogue: 0,0:00:09.80,0:00:11.81,Cap,,0,0,0,,IT SAID {\c&H3434FF&}ONE{\c&HFFFFFF&} {\c&H3434FF&}PLAYER{\c&HFFFFFF&} {\c&H3434FF&}ONLINE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.81,0:00:12.51,Cap,,0,0,0,,JUST ONE.
+Dialogue: 0,0:00:12.51,0:00:15.37,Cap,,0,0,0,,I FOUND HIM AT THE {\c&H3434FF&}END{\c&HFFFFFF&} OF THE {\c&H3434FF&}HALL...{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.37,0:00:17.38,Cap,,0,0,0,,{\c&H3434FF&}STANDING{\c&HFFFFFF&} COMPLETELY {\c&H3434FF&}STILL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.40,0:00:20.45,Cap,,0,0,0,,SO I {\c&H3434FF&}CHECKED{\c&HFFFFFF&} THE PLAYER LIST {\c&H3434FF&}AGAIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.40,0:00:22.50,Cap,,0,0,0,,{\c&H3434FF&}ZERO{\c&HFFFFFF&} {\c&H3434FF&}PLAYERS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.50,0:00:24.98,Cap,,0,0,0,,THEN THE CHAT {\c&H3434FF&}LIT{\c&HFFFFFF&} UP.
+Dialogue: 0,0:00:24.98,0:00:26.31,Cap,,0,0,0,,{\c&H3434FF&}STOP{\c&HFFFFFF&} {\c&H3434FF&}LOOKING{\c&HFFFFFF&} AT ME.
+Dialogue: 0,0:00:28.20,0:00:29.59,Cap,,0,0,0,,I {\c&H3434FF&}TURNED{\c&HFFFFFF&} {\c&H3434FF&}AROUND.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.59,0:00:30.20,Cap,,0,0,0,,{\c&H3434FF&}NOBODY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.80,0:00:33.11,Cap,,0,0,0,,{\c&H3434FF&}WHY{\c&HFFFFFF&} {\c&H3434FF&}ARE{\c&HFFFFFF&} {\c&H3434FF&}YOU{\c&HFFFFFF&} {\c&H3434FF&}STILL{\c&HFFFFFF&} {\c&H3434FF&}PLAYING?{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.70,0:00:35.51,Cap,,0,0,0,,I HIT {\c&H3434FF&}LEAVE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.51,0:00:36.05,Cap,,0,0,0,,{\c&H3434FF&}NOTHING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.05,0:00:37.94,Cap,,0,0,0,,THE BUTTON WOULDN'T {\c&H3434FF&}RESPOND.{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.50,0:00:40.44,Cap,,0,0,0,,SOMETHING {\c&H3434FF&}MOVED{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.44,0:00:41.07,Cap,,0,0,0,,{\c&H3434FF&}BEHIND{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:44.05,0:00:46.48,Cap,,0,0,0,,THEN I {\c&H3434FF&}CHECKED{\c&HFFFFFF&} THE PLAYER LIST {\c&H3434FF&}AGAIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.48,0:00:47.99,Cap,,0,0,0,,AND {\c&H3434FF&}REALIZED{\c&HFFFFFF&} SOMETHING.
+Dialogue: 0,0:00:47.99,0:00:50.36,Cap,,0,0,0,,THERE HAD {\c&H3434FF&}NEVER{\c&HFFFFFF&} BEEN ANOTHER {\c&H3434FF&}PLAYER.{\c&HFFFFFF&}

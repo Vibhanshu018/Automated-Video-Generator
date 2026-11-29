@@ -1,0 +1,20 @@
+# heavy render intermediates — rebuilt by build/encode.sh
+frames/
+build/vo_wav/
+build/__pycache__/
+*.pyc
+
+# media the repo's root .gitignore excludes (regenerate with build/audio.py + encode.sh)
+assets/vo/*.mp3
+assets/audio/*.wav
+out/*.mp4
+
+# stills we DO ship
+!out/thumbnail.jpg
+!out/scare_frame.jpg
+!out/cover_one_player.jpg
+
+# python venv / node bits
+.venv/
+node_modules/
+package*.json
